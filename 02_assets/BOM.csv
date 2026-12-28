@@ -1,0 +1,9 @@
+item,role,where_used,distributed_as_asset,source_or_evidence,attribution
+仓库与货物及雪景,程序生成几何和材质,01_project/H07.blend,工程内,01_project/tools/warehouse.py,本单权利附件
+物理与镜头,本镜头刚体连接和相机,01_project/H07.blend,工程内,03_cache/main.json,本单权利附件
+外部模型贴图音视频及HDRI,未使用,无,否,08_preview/verification/mac.txt,无
+Blender 4.5.9 LTS,场景编辑与渲染及内置Bfont标牌,01_project 和 04_render,无软件及外部字体包,https://www.blender.org/about/license/,工具名及版本见说明
+CPython 3.11.16,执行工具,01_project/tools,否,https://docs.python.org/3/license.html,工具名及版本见说明
+FFmpeg,视频编码及预览排版,07_output 和 08_preview,否,https://ffmpeg.org/legal.html,工具名见说明
+Arial Bold 和 Consolas Bold,Windows 系统字体用于预览页文字栅格化,08_preview 下三张说明图,无字体文件,https://learn.microsoft.com/en-us/typography/fonts/font-faq,仅用于预览图像
+OpenAI Codex,脚本及文档制作辅助,本次制作流程,无模型或服务分发,RIGHTS.md,已披露

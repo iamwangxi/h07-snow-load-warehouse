@@ -1,0 +1,2 @@
+shot,title,first_frame,last_frame,frame_count,fps,duration_seconds,width,height,camera,lens_mm,sequence,movie,proxy,audio
+H07-01,木结构仓库被积雪压垮,1,96,96,24,4,1280,720,Dolly,38,04_render/wide/H07_%04d.png,07_output/H07.mp4,08_preview/H07_proxy.mp4,none

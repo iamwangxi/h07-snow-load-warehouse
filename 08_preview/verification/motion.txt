@@ -1,0 +1,3 @@
+PASS main roof [15, 14, 13, 15, None] loft [36, 35, 31, 36, None]
+PASS light roof [None, None, None, None, None] loft [None, None, None, None, None]
+PASS braced roof [None, None, None, None, None] loft [None, None, None, None, None]

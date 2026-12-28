@@ -1,0 +1,6 @@
+ENV Windows AMD64 3.11.16 bpy 4.5.9 LTS
+SCENE 1491 objects; 18 materials; 747 meshes
+PROJECT relative output; external files=0; baked=1..96; 1280x720 RGB16; 24fps; Cycles samples=64
+RIG 75 simulated bodies; 1 fixed floor; 15 breakable constraints; body animation tracks=0
+TEST braced roof [None, None, None, None, None] loft [None, None, None, None, None]
+PASS braced

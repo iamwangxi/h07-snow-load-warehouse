@@ -1,0 +1,13 @@
+{
+  "dimensions": [
+    1280,
+    720,
+    3
+  ],
+  "frame": 33,
+  "mean_abs_16bit": 5.602048611111111,
+  "max_abs_16bit": 125,
+  "p99_abs_16bit": 57.0,
+  "normalized_mean_abs": 8.548178242330222e-05,
+  "different_values": 961330
+}

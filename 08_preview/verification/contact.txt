@@ -1,0 +1,5 @@
+bay 00: snow/roof_near=12 roof/loft_near=33 tilt_deg=9.39 loft_drop_1mm=33
+bay 01: snow/roof_near=11 roof/loft_near=32 tilt_deg=8.71 loft_drop_1mm=32
+bay 02: snow/roof_near=9 roof/loft_near=28 tilt_deg=35.71 loft_drop_1mm=28
+bay 03: snow/roof_near=13 roof/loft_near=33 tilt_deg=9.8 loft_drop_1mm=33
+bay 04: snow/roof_near=7 roof/loft_near=None tilt_deg=None loft_drop_1mm=None
